@@ -1,0 +1,21 @@
+setup-data 재실행 성공
+rate-02 재실행 성공
+rate-04 재실행 성공
+rate-06 재실행 성공
+rate-08 재실행 성공
+rate-10 재실행 성공
+rate-12 재실행 성공
+rate-14 재실행 성공
+results/analysis_table.csv 내용 일치
+results/event_change.csv 내용 일치
+results/lag_corr.csv 내용 일치
+results/monthly_change.csv 내용 일치
+results/number_check.csv 내용 일치
+results/robustness.csv 내용 일치
+results/source_check.csv 내용 일치
+results/verification.csv 내용 일치
+evidence/number_trace.csv 내용 일치
+figures/fig1_rate_trends.png 재생성 성공; 파일 해시 일치
+figures/fig2_spread_changes.png 재생성 성공; 파일 해시 일치
+figures/fig3_lag_corr.png 재생성 성공; 파일 해시 일치
+검증 성공: 모든 코드 셀 및 결과표·그림 재현
